@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024" role="img" aria-label="Momiji Editor">
+  <defs>
+    <linearGradient id="paper" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#FFFDF5"/>
+      <stop offset="1" stop-color="#F4EAD7"/>
+    </linearGradient>
+    <linearGradient id="leaf" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#D96543"/>
+      <stop offset="1" stop-color="#B83A24"/>
+    </linearGradient>
+  </defs>
+  <rect width="1024" height="1024" rx="228" fill="url(#paper)"/>
+  <rect x="24" y="24" width="976" height="976" rx="208" fill="none" stroke="#E4D6BE" stroke-width="10"/>
+  <path d="M512 132
+           L570 330 L714 238 L676 414 L840 382 L738 520 L874 628 L684 660 L728 824
+           L566 744 L512 918 L458 744 L296 824 L340 660 L150 628 L286 520 L184 382
+           L348 414 L310 238 L454 330 Z"
+        fill="url(#leaf)"/>
+  <path d="M512 214 L512 846 M512 470 L392 386 M512 470 L632 386 M512 604 L378 560 M512 604 L646 560"
+        fill="none" stroke="#F4C9B7" stroke-width="18" stroke-linecap="round" opacity="0.55"/>
+  <path d="M512 874 L512 980" fill="none" stroke="#7E2A1A" stroke-width="30" stroke-linecap="round"/>
+  <circle cx="512" cy="512" r="330" fill="none" stroke="#C24A2E" stroke-width="8" opacity="0.18"/>
+</svg>

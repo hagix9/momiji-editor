@@ -1,0 +1,3 @@
+"CFBundleDisplayName" = "Momiji Editor";
+"CFBundleName" = "Momiji Editor";
+"NSLocalNetworkUsageDescription" = "「LAN 共有」を開始している間だけ、同じネットワークの Momiji Editor を探してテキストとファイルをやり取りします。";

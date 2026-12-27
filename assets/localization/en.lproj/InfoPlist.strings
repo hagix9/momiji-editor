@@ -1,0 +1,3 @@
+"CFBundleDisplayName" = "Momiji Editor";
+"CFBundleName" = "Momiji Editor";
+"NSLocalNetworkUsageDescription" = "Only while LAN Sharing is on, Momiji Editor looks for other Momiji Editors on this network to exchange text and files.";

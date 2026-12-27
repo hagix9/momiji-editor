@@ -1,0 +1,15 @@
+Momiji Editor
+Copyright 2026 The Momiji Editor authors
+
+This product is licensed under the Apache License, Version 2.0. See LICENSE.
+
+The licences of the third-party libraries contained in the program are given in
+THIRD-PARTY-LICENSES.txt, and those of the Rust standard library in
+RUST-STANDARD-LIBRARY-COPYRIGHT.html, in each distribution.
+
+The table crates/momiji-storage/src/jis0212_table.rs was generated with encoding_rs, whose
+data comes from the WHATWG Encoding Standard. Their notices are in THIRD-PARTY-LICENSES.txt.
+
+The Windows program contains parts of the Microsoft C and C++ runtime and of the Windows SDK
+libraries, linked in by Microsoft Visual Studio. Those parts are not covered by the Apache
+License; Microsoft's licence terms for them apply.

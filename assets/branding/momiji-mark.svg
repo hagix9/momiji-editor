@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" role="img" aria-label="Momiji">
+  <path d="M64 10
+           L71 39 L90 26 L85 51 L108 46 L93 65 L112 79 L86 84 L92 108
+           L71 96 L64 120 L57 96 L36 108 L42 84 L16 79 L35 65 L20 46
+           L43 51 L38 26 L57 39 Z"
+        fill="#C24A2E"/>
+  <path d="M64 24 L64 104 M64 50 L48 39 M64 50 L80 39 M64 70 L46 64 M64 70 L82 64"
+        fill="none" stroke="#F7D8C9" stroke-width="3" stroke-linecap="round" opacity="0.6"/>
+  <path d="M64 106 L64 122" fill="none" stroke="#8E2F1D" stroke-width="5" stroke-linecap="round"/>
+</svg>
